@@ -1,0 +1,8 @@
+import random
+
+def generate_random_numbers(length):
+    random_numbers = [random.randint(1, 100) for _ in range(length)]
+    return random_numbers
+
+result = generate_random_numbers(10)
+print(result)
